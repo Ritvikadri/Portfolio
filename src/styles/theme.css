@@ -1,0 +1,175 @@
+/* ===== light theme ===== */
+html.light-theme{color-scheme:light}
+html.light-theme :is(.ab-title,.ab-text,.sec-title,#skills h2,#certificates h2,#journey h2,#looking h2,#contact h2,.tl h3){color:var(--ink);text-shadow:none}
+html.light-theme :is(.looking-intro,.tl p){color:#344b69}
+html.light-theme .ab-w{opacity:calc(.2 + .8*var(--k,1));text-shadow:0 0 calc(var(--g,0)*22px) rgba(36,104,223,calc(var(--g,0)*.45))}
+html.light-theme .ab-hl{color:#1b5fd0}
+html.light-theme :is(header,.rail){text-shadow:none}
+html.light-theme .sh-status{color:#0b1a33;background:rgba(255,255,255,.8)}
+/* hero */
+html.light-theme .hx-welcome span{background-image:linear-gradient(90deg,#465d8c 25%,#2468df 50%,#465d8c 75%)}
+html.light-theme :is(.hx-handle span,.hx-role){color:var(--ink)}
+html.light-theme .hx-tag{color:#3d5273}
+html.light-theme .hx-tag .c1{color:#1d62d6}
+html.light-theme .hx-tag .c2{color:#0b7490}
+html.light-theme .hx-tag .c3{background-image:linear-gradient(90deg,#5b3fd0,#9333c9)}
+html.light-theme .hx-name{filter:drop-shadow(0 6px 18px rgba(36,104,223,.18))}
+html.light-theme .hx-stat b{background-image:linear-gradient(180deg,#2468df,#123f9a);filter:none}
+html.light-theme .hx-stat span{color:var(--ink)}
+html.light-theme .gb-static{color:#0b1a33;background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1px rgba(36,104,223,.35),0 10px 24px -14px rgba(20,50,100,.35)}
+html.light-theme .gb-primary .gb-static{color:#fff;background:#1f5fe0}
+/* ribbon */
+html.light-theme .mq{-webkit-text-stroke:1.5px rgba(23,71,168,.55);text-shadow:none}
+html.light-theme .mq.r{-webkit-text-stroke-color:var(--acc)}
+/* tilted fact cards */
+html.light-theme .fc{color:var(--ink);background:linear-gradient(165deg,#fff,#e4eeff 80%)}
+html.light-theme .fc-stack{--g:#1668b8!important}
+html.light-theme .fc-obsessions{--g:#4b4fd0!important}
+html.light-theme .fc-now{--g:#0b7a70!important}
+html.light-theme .fc-art{opacity:.45}
+html.light-theme :is(.fc-title,.fc-list li,.fc-chips span){color:var(--ink);text-shadow:none}
+html.light-theme :is(.fc-flip,.fc-grp h4){color:#4c6187}
+/* projects, open to, dialog */
+html.light-theme :is(.pjc-card,.ot-card,.bd-panel){color:var(--ink)}
+html.light-theme :is(.pjc-main h3,.ot-card h3,.bd-panel h2){color:var(--ink);text-shadow:none}
+html.light-theme :is(.pjc-desc,.ot-card p,.bd-desc,.bd-card p,.bd-hl li,.bd-tags span){color:#2c4163}
+html.light-theme :is(.pjc-sub,.bd-sub,.bd-card h3,.bd-blk h3){color:#1b5fd0}
+html.light-theme :is(.pjc-hint,.bd-cat,.bd-soon){color:#4c6187}
+html.light-theme .ot-n{color:rgba(36,104,223,.12)}
+html.light-theme .pc-status.live{color:#08754a;border-color:rgba(8,117,74,.4)}
+html.light-theme .pc-status.wip{color:#8a5a00;border-color:rgba(138,90,0,.4)}
+html.light-theme .pc-status.proto{color:#1b5fd0}
+html.light-theme .bd{background:rgba(214,227,248,.82)}
+html.light-theme .bd-card{background:#fff;border-color:rgba(24,74,145,.16)}
+html.light-theme .bd-x{background:#fff;color:#1b5fd0}
+/* "there's more": title sits on both the picture and the page */
+html.light-theme .more-wrap .scroll-expand__title{color:#2468df;text-shadow:0 0 18px #fff,0 0 4px #fff}
+html.light-theme :is(.more-ov,.more-h){color:var(--ink);text-shadow:0 0 30px #fff}
+html.light-theme .more-sub{color:#1b5fd0}
+html.light-theme .more-desc{color:#2c4163}
+html.light-theme .more-wrap .scroll-expand__hint{color:#4c6187}
+
+/* ===== header menu (tablet + phone) ===== */
+.sh-burger,.sh-menu{display:none}
+@media(max-width:1200px){
+  .sh{display:flex;justify-content:flex-start;padding:max(12px,env(safe-area-inset-top)) 16px 12px}
+  .sh-status,.sh-nav,.sh-end{display:none}
+  .sh-burger{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #2f6bff;background:rgba(4,10,28,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:600 15px 'Inter Tight',sans-serif;cursor:pointer}
+  .sh-burger i{font-style:normal;width:16px}
+  .sh-menu{position:absolute;top:calc(100% - 4px);left:16px;display:grid;width:min(280px,calc(100vw - 32px));max-height:calc(100dvh - 90px);overflow-y:auto;padding:8px;border-radius:18px;border:1px solid rgba(98,201,255,.35);background:#080e22;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .sh-menu button{min-height:44px;padding:0 14px;text-align:left;border:0;border-radius:11px;background:none;color:#e4ecff;font:600 16px 'Inter Tight',sans-serif;cursor:pointer}
+  .sh-menu button[aria-current]{background:#2f6bff;color:#fff}
+  html.light-theme :is(.sh-burger,.sh-menu){background:#fff;color:#0b1a33}
+  html.light-theme .sh-menu button{color:#0b1a33}
+  html.light-theme .sh-menu button[aria-current]{color:#fff}
+}
+
+/* ===== tablet ===== */
+.fc-title{font-size:clamp(36px,4.2vw,54px)}
+@media(max-width:1100px){
+  .fx{grid-template-columns:repeat(2,minmax(0,1fr));gap:4vh 3vw}
+  .fx>:last-child{grid-column:1/-1}
+  .fc-title{font-size:48px}
+  .rail{display:none}
+}
+@media(min-width:601px) and (max-width:900px){
+  .ot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ot-item:last-child{grid-column:1/-1}
+}
+
+/* ===== phone ===== */
+@media(max-width:700px){
+  .fx{grid-template-columns:minmax(0,1fr)}
+  .fc-title{font-size:clamp(36px,11vw,48px)}
+  .fc-body{padding:24px 22px}
+  .theme-rope-wrap{right:-66px;transform:scale(.75);transform-origin:top right}
+  .hx{padding:96px 16px 48px}
+  .hx-welcome{gap:8px;letter-spacing:.2em;font-size:10px;white-space:nowrap}
+  .hx-kick,.hx-handle{gap:10px;width:100%}
+  .hx-kick span{font-size:clamp(11px,3.6vw,18px);letter-spacing:.2em;padding-left:.2em}
+  .hx-handle span{font-size:17px}
+  .hx-name{font-size:clamp(58px,19vw,130px)}
+  .hx-cta{flex-direction:column;align-items:center}
+  .hx-stat-row{padding:18px 4px}
+  .marquee{padding:24px 0}
+  #about .about-grid{padding:92px 20px 2vh}
+  #about .lan3d-wrap{height:520px}
+  .facts-sec{padding:8vh 16px 4vh}
+  .pjc .sec-title{padding:0 20px}
+  .pjc-info{width:calc(100vw - 32px)}
+  .journey{padding:12vh 20px}
+  .tl{padding-left:32px}
+  .tl::before,.tl::after{left:4px}
+  .tl li::before{left:-33px}
+  .skills .pin{padding:0 16px}
+  .cloud{gap:8px}
+  .chip{padding:9px 14px}
+  .contact{padding:12vh 20px}
+  .bd{padding:12px}
+  .bd-wrap .border-glow-inner{max-height:92dvh}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .skills,.certificates{height:auto}
+  .skills .pin,.cert-pin{position:static;height:auto;padding-top:80px;padding-bottom:40px}
+  .cert-window{min-height:320px;max-height:none;overflow-x:auto}
+  .cert-track{transform:none!important}
+  .chip{--e:1}
+}
+
+/* phones: trim sideways overflow on <main> only. Never set overflow on <html>: it breaks the pinned (sticky) scroll sections */
+@media(max-width:700px){main{overflow-x:clip}}
+
+/* ===== dot background on THE STACK / OBSESSIONS / RIGHT NOW ===== */
+.fc{background:#131017}
+.fc .fc-art{opacity:1;background:radial-gradient(circle,rgba(255,255,255,.13) 2px,transparent 2.8px) 0 0/24px 24px}
+html.light-theme .fc{background:#fff}
+html.light-theme .fc .fc-art{opacity:1;background:radial-gradient(circle,rgba(11,26,51,.16) 2px,transparent 2.8px) 0 0/24px 24px}
+
+/* ===== certificates: normal section, track scrolls by itself ===== */
+#certificates.certificates{height:auto}
+#certificates .cert-pin{position:static;height:auto;min-height:100vh;padding-top:96px;padding-bottom:48px}
+#certificates .cert-window{flex:none;height:clamp(320px,46vh,540px);min-height:0;max-height:none;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x pan-y}
+#certificates .cert-window::-webkit-scrollbar{display:none}
+#certificates .cert-track{transform:none!important;transition:none;width:max-content;height:100%}
+
+/* ===== header icons ===== */
+.sh-end{justify-self:end;display:flex;gap:10px;margin-right:64px}
+.sh-end a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid #2f6bff;background:rgba(4,10,28,.7);color:#fff;transition:background .2s,transform .2s}
+.sh-end a:hover{background:#2f6bff;transform:translateY(-2px)}
+.sh-end a:focus-visible{outline:2px solid #62c9ff;outline-offset:3px}
+html.light-theme .sh-end a{background:#fff;color:#0b1a33}
+html.light-theme .sh-end a:hover{background:#2468df;color:#fff}
+@media(max-width:1200px){.sh .sh-end{display:flex;margin:0 56px 0 auto;gap:8px}}
+
+/* wider project ring on desktop */
+@media(min-width:901px){.pjc-stage{height:clamp(500px,78vh,760px)}}
+@media(max-width:1200px){.sh-burger{order:-1}}
+
+/* ===== stargrid background on the three cards ===== */
+.fc,html.light-theme .fc{background:#010413}
+.fc .fc-art,html.light-theme .fc .fc-art{opacity:1;background:url("../assets/stargrid.webp") 0 0/490px 484px}
+/* the stargrid is dark, so these cards keep light text in both themes */
+html.light-theme .fc{color:#fff}
+html.light-theme .fc-stack{--g:#62c9ff!important}
+html.light-theme .fc-obsessions{--g:#8f9bff!important}
+html.light-theme .fc-now{--g:#3de0d0!important}
+html.light-theme .fc .fc-title{color:#fff}
+html.light-theme .fc :is(.fc-list li,.fc-chips span){color:#e4ecff}
+html.light-theme .fc :is(.fc-flip,.fc-grp h4){color:#8fa3c8}
+
+/* sparkles and the cursor star stay above the header and dialogs, so the pointer is never lost */
+.trail{z-index:10000}
+
+/* "Open to Collaborate" on tablets too */
+@media(min-width:601px) and (max-width:1200px){.sh .sh-status{display:inline-flex;order:-2;margin-right:12px;padding:10px 16px;font-size:14px;white-space:nowrap}}
+
+/* ===== previous / next arrows ===== */
+.nav-arrows{display:flex;justify-content:center;gap:16px;margin-top:18px}
+.nav-arrows button{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:50%;border:1.5px solid #2f6bff;background:rgba(4,10,28,.7);color:#fff;font:400 20px/1 'Inter Tight',system-ui,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.nav-arrows button:hover{background:#2f6bff;transform:translateY(-2px)}
+.nav-arrows button:focus-visible{outline:2px solid #62c9ff;outline-offset:3px}
+html.light-theme .nav-arrows button{background:#fff;color:#0b1a33}
+html.light-theme .nav-arrows button:hover{background:#2468df;color:#fff}
+#certificates .cert-heading{margin-bottom:3vh}
+#certificates .cert-pin{padding-bottom:28px}
+#certificates .cert-progress{margin-top:10px}
