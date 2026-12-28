@@ -9,13 +9,11 @@
 export const EMAIL = "ritvikadri@gmail.com";
 export const GITHUB_URL = "https://github.com/Ritvikadri";
 
-// TODO: paste your own LinkedIn profile address between the quotes,
-// e.g. "https://www.linkedin.com/in/your-name/"
-export const LINKEDIN_URL = "https://www.linkedin.com/";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/ritvikadri/";
 
 // This opens a new Gmail "compose" window already addressed to you.
 // (You don't need to change it - it is built from EMAIL above.)
-export const GMAIL_URL = "https://mail.google.com/mail/?view=cm&fs=1&to=" + EMAIL;
+export const GMAIL_URL = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(EMAIL);
 
 // ---------------------------------------------------------------------
 //  CONTACT BUTTONS (big glass buttons in the CONTACT section)
@@ -26,7 +24,7 @@ export const GMAIL_URL = "https://mail.google.com/mail/?view=cm&fs=1&to=" + EMAI
 //
 //  To ADD a button, copy one line and change it.   To REMOVE one, delete its line.
 export const CONTACT_BUTTONS = [
-  { label: EMAIL, href: GMAIL_URL, primary: true },
+  { label: "Mail ↗", href: GMAIL_URL },
   { label: "GitHub ↗", href: GITHUB_URL },
   { label: "LinkedIn ↗", href: LINKEDIN_URL },
 ];

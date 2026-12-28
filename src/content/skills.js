@@ -17,13 +17,13 @@
 // =====================================================================
 
 export const SKILL_GROUPS = [
-  { title: "Languages", items: ["Python", "C", "JavaScript", "HTML", "CSS"] },
-  { title: "Frameworks", items: ["React", "Tailwind", "Streamlit", "Flask", "FastAPI"] },
-  { title: "Tools & APIs", items: ["Git", "Gemini API", "AI APIs"] },
+  { title: "Languages", items: ["Python", "C++", "HTML", "CSS", "JavaScript"] },
+  { title: "Frameworks", items: ["React", "Tailwind", "PyTorch", "Flask", "FastAPI"] },
+  { title: "Tools & APIs", items: ["Gemini API", "AI APIs", "Git"] },
 ];
 
 // "NOW LEARNING →" line under the chips, and "Now learning" on the RIGHT NOW card.
-export const NOW_LEARNING = ["C beyond arrays", "Open-source workflows"];
+export const NOW_LEARNING = ["JAVA", "Open-source workflows"];
 
 // ⛔ Not for editing: a flat list of every skill, used by the chips.
 export const ALL_SKILLS = SKILL_GROUPS.flatMap(g => g.items);

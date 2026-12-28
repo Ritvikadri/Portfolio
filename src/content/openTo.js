@@ -16,17 +16,17 @@
 export const OPEN_TO = [
   {
     title: "Open source",
-    text: "Beginner-friendly projects where I can contribute, learn good workflows, and grow with a community.",
+    text: "Open to contributing to impactful projects, collaborating with developers, and growing through real-world development experience.",
     color: "blue",
   },
   {
     title: "Collaborations",
-    text: "Small teams building practical web tools, AI experiments, or ideas that help people.",
+    text: "Open to collaborating with small teams to build practical web applications, explore AI innovations, and develop solutions that make a difference.",
     color: "violet",
   },
   {
     title: "Learning opportunities",
-    text: "Projects, workshops, and internships where I can strengthen my software development skills.",
+    text: "Open to projects, workshops, and internships that enhance my technical skills and expand my software development experience.",
     color: "teal",
   },
 ];

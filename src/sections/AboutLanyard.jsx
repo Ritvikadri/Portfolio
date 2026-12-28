@@ -5,14 +5,14 @@ const base = import.meta.env.BASE_URL;
 /**
  * The About-section ID card: the React Bits Lanyard with my card art and strap.
  * To change the card pictures, replace these files in /public (keep the same names):
- *   card-front.png  card-back.png  band.png
+ *   card-front.webp  card-back.webp  band.png
  */
 export default function AboutLanyard() {
   return (
     <>
       <Lanyard
-        frontImage={base + "card-front.png"}
-        backImage={base + "card-back.png"}
+        frontImage={base + "card-front.webp"}
+        backImage={base + "card-back.webp"}
         strapImage={base + "band.png"}
         orientation="portrait"
         finish="glossy"

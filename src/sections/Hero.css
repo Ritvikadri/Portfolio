@@ -1,0 +1,52 @@
+.pf{position:relative;min-height:100vh;display:flex;align-items:flex-end;justify-content:center;background:transparent;padding-top:100px;color:#fff;font-family:'Inter Tight',sans-serif}
+.pf-stage{position:relative;width:min(100%,calc((100vh - 100px)*1.954));aspect-ratio:1280/655;container-type:inline-size}
+.pf p,.pf h1,.pf h2,.pf ul{margin:0;padding:0}
+.pf-word{position:absolute;left:5.4%;top:-3%;width:88.5%;height:50%;touch-action:pan-y}
+.pf-laptop{position:absolute;left:25.75%;bottom:0;width:62.5%;height:auto;pointer-events:none;filter:drop-shadow(0 0 28px rgba(0,120,255,.3))}
+.pf-intro{position:absolute;left:5.2%;top:26%;text-align:left;pointer-events:none}
+.pf-hello{font:400 2.4cqw 'Kaushan Script',cursive}
+.pf h1{font:400 7.4cqw/1.08 'Anton',sans-serif;text-transform:uppercase;color:#fff;letter-spacing:0}
+.pf h1 i{font-style:normal;color:#00c8ff}
+.pf h2{font:400 2.8cqw/1.15 'Anton',sans-serif;text-transform:uppercase;color:#00c8ff;letter-spacing:.01em}
+.pf h2 span{display:block}
+.pf .pf-pill{display:inline-block;margin:1cqw 0;padding:.4cqw 1cqw;border:1px solid #0a7fb8;border-radius:99px;font:600 1.15cqw 'Inter Tight',sans-serif;white-space:nowrap}
+.pf .pf-text{width:28cqw;border-left:2px solid #00c8ff;padding-left:.8cqw;font:500 1.25cqw/1.35 'Inter Tight',sans-serif}
+.pf-cta{width:max-content;pointer-events:auto;margin-top:2.4cqw}
+.pf .pf-motto{display:flex;gap:2.6cqw;margin-top:2.2cqw;font:600 1cqw 'Inter Tight',sans-serif;letter-spacing:.3em;text-transform:uppercase}
+.pf ul.pf-stats{position:absolute;right:2%;top:38%;list-style:none;border-left:1px solid rgba(255,255,255,.35);padding-left:1.8cqw;text-align:left}
+.pf-stats li+li{margin-top:1.3cqw;padding-top:1.3cqw;border-top:1px solid rgba(255,255,255,.25)}
+.pf-stats b{display:block;font:400 3.4cqw/1 'Anton',sans-serif;color:#00c8ff}
+.pf-stats span{display:block;width:9cqw;font:600 1cqw/1.3 'Inter Tight',sans-serif;text-transform:uppercase}
+/* premium finish */
+.pf-stage::before{content:"";position:absolute;left:25%;top:42%;width:52%;height:55%;background:radial-gradient(closest-side,rgba(0,110,255,.28),transparent);pointer-events:none}
+.pf h1{background:linear-gradient(110deg,#fff 40%,#8fd8ff 50%,#fff 60%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pfShine 7s linear infinite}
+.pf .pf-pill{background:rgba(10,30,70,.35);backdrop-filter:blur(10px)}
+.pf ul.pf-stats{border:1px solid rgba(120,190,255,.2);border-radius:1.2cqw;padding:1.6cqw;background:linear-gradient(160deg,rgba(40,100,220,.14),rgba(5,12,30,.2));backdrop-filter:blur(12px)}
+.pf-intro>*,.pf-stats{animation:pfRise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.pf-intro>:nth-child(2){animation:pfRise 1.1s .1s cubic-bezier(.2,.8,.2,1) both,pfShine 7s linear infinite}
+.pf-intro>:nth-child(3){animation-delay:.2s}.pf-intro>:nth-child(4){animation-delay:.3s}.pf-intro>:nth-child(5){animation-delay:.4s}.pf-intro>:nth-child(n+6),.pf-stats{animation-delay:.5s}
+@keyframes pfRise{from{opacity:0;transform:translateY(30px);filter:blur(8px)}}
+@keyframes pfShine{from{background-position:100% 0}to{background-position:-50% 0}}
+html.light-theme .pf,html.light-theme .pf :is(h1){color:#0b1a33}
+html.light-theme .pf h1{background-image:linear-gradient(110deg,#0b1a33 40%,#2468df 50%,#0b1a33 60%)}
+@media(prefers-reduced-motion:reduce){.pf *{animation:none!important}}
+@media(max-width:760px),(max-width:1100px) and (orientation:portrait){
+  .pf{align-items:center}
+  .pf-stage{width:100%;aspect-ratio:auto;display:flex;flex-direction:column;container-type:normal;padding:0 20px 40px}
+  .pf-word{position:static;width:100%;height:30vw}
+  .pf-intro,.pf ul.pf-stats{position:static}
+  .pf-laptop{position:static;width:100%;height:auto;order:2}
+  .pf-hello{font-size:22px}.pf h1{font-size:16vw}.pf h2{font-size:6.5vw}
+  .pf .pf-pill{font-size:11px;white-space:normal}.pf .pf-text{width:auto;font-size:15px}
+  .pf-cta{margin-top:18px}.pf .pf-motto{font-size:11px;gap:18px}
+  .pf ul.pf-stats{order:3;display:flex;justify-content:space-between;border:0;padding:0}
+  .pf-stats li+li{margin:0;padding:0;border:0}.pf-stats b{font-size:34px}.pf-stats span{width:auto;font-size:10px}
+}
+/* small landscape screens: keep the banner text readable */
+@media(min-width:761px) and (max-width:1100px) and (orientation:landscape){
+  .pf .pf-pill,.pf .pf-motto,.pf-stats span{font-size:max(10px,1.1cqw)}
+  .pf .pf-text{font-size:max(12px,1.25cqw)}
+}
+/* light theme: keep dark text readable where it crosses the big blue word */
+html.light-theme .pf-hello,html.light-theme .pf h1{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 8px #fff)}
+html.light-theme .pf .pf-pill{background:rgba(255,255,255,.75)}

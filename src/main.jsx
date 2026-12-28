@@ -25,7 +25,11 @@ import Contact from "./sections/Contact.jsx";
 import Footer from "./sections/Footer.jsx";
 import { mountGlassRows } from "./components/GlassButton.jsx";
 
-// --- styles ---
+// --- page effects (plain JavaScript, no React) ---
+import "./effects/index.js";
+
+// --- styles (order matters: later files override earlier ones) ---
+import "./styles/base.css";
 import "./styles/react.css";
 import "./styles/projects.css";
 import "./styles/site.css";

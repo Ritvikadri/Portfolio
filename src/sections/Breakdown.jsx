@@ -13,17 +13,29 @@ export default function Breakdown({ project: p, onClose }) {
   const light = useLight();
   const [closing, setClosing] = useState(false);
   const closeRef = useRef(null);
-  const close = () => { setClosing(true); setTimeout(onClose, 260); };
+  const dialogRef = useRef(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+  const close = () => { setClosing(true); setTimeout(() => onCloseRef.current(), 260); };
+  // runs once per opening: the parent re-renders while the carousel autoplays
   useEffect(() => {
     const prevOverflow = document.body.style.overflow, prevFocus = document.activeElement;
     document.body.style.overflow = "hidden";
-    closeRef.current && closeRef.current.focus();
-    const onKey = e => { if (e.key === "Escape") { setClosing(true); setTimeout(onClose, 260); } };
+    closeRef.current?.focus();
+    const onKey = e => {
+      if (e.key === "Escape") close();
+      if (e.key !== "Tab") return;
+      const items = dialogRef.current.querySelectorAll("a[href], button:not([disabled])");
+      const first = items[0], last = items[items.length - 1], at = document.activeElement;
+      const outside = !dialogRef.current.contains(at);
+      if (e.shiftKey && (at === first || outside)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && (at === last || outside)) { e.preventDefault(); first.focus(); }
+    };
     addEventListener("keydown", onKey);
-    return () => { document.body.style.overflow = prevOverflow; removeEventListener("keydown", onKey); prevFocus && prevFocus.focus && prevFocus.focus(); };
-  }, [onClose]);
+    return () => { document.body.style.overflow = prevOverflow; removeEventListener("keydown", onKey); prevFocus?.focus?.(); };
+  }, []);
   return createPortal(
-    <div className={"bd" + (closing ? " out" : "")} role="dialog" aria-modal="true" aria-label={`${p.title} breakdown`} onClick={e => e.target === e.currentTarget && close()}>
+    <div ref={dialogRef} className={"bd" + (closing ? " out" : "")} role="dialog" aria-modal="true" aria-label={`${p.title} breakdown`} onClick={e => e.target === e.currentTarget && close()}>
       <div className="bd-wrap">
         <BorderGlow animated className="bd-glow" backgroundColor={light ? "#f7faff" : "#080e22"} borderRadius={28} glowRadius={30} glowIntensity={1.2} coneSpread={28} edgeSensitivity={14}
           glowColor="205 100 70" colors={["#62c9ff", "#2f6bff", "#7a4dff"]} fillOpacity={0.45}>

@@ -18,12 +18,12 @@ portfolio-react/
 ├── public/                  ← 🖼️  YOUR PICTURES go here
 │   ├── certificates/        ←     certificate images / PDFs
 │   ├── projects/            ←     project screenshots
-│   ├── card-front.png  card-back.png  band.png   ← the 3D ID card in "About"
-│   └── more-bg.jpg          ←     background of the "There's more." screen
+│   ├── card-front.webp  card-back.webp  band.png   ← the 3D ID card in "About"
+│   └── more-bg.webp          ←     background of the "There's more." screen
 │
 ├── src/
 │   ├── content/             ← ✏️  ★ THIS IS THE ONLY FOLDER YOU NEED TO EDIT ★
-│   │   ├── profile.js           name, role, tagline, About text, counters, ribbon, footer
+│   │   ├── profile.js           name, banner text and numbers, About, ribbon, footer
 │   │   ├── links.js             email, GitHub, LinkedIn, contact buttons
 │   │   ├── projects.js          the project carousel
 │   │   ├── certificates.js      the certificate strip
@@ -35,11 +35,11 @@ portfolio-react/
 │   │
 │   ├── sections/            ← ⛔ code that DRAWS each part of the page (no need to touch)
 │   ├── components/          ← ⛔ reusable effects (glass buttons, 3D card, carousel…)
+│   ├── effects/             ← ⛔ scroll, sparkles, theme switch, certificate strip
 │   ├── styles/              ← 🎨 colours & layout (CSS) - only if you want to restyle
 │   └── main.jsx             ← ⛔ connects sections to index.html
 │
-├── index.html               ← the page skeleton (+ the big SECTION TITLES, see below)
-└── public/script.js         ← ⛔ scroll / sparkle / animation engine
+└── index.html               ← the page skeleton (+ the big SECTION TITLES, see below)
 ```
 
 ---
@@ -52,8 +52,8 @@ portfolio-react/
 | **Add / remove a project**              | `src/content/projects.js`         |
 | Add / remove a skill                    | `src/content/skills.js`           |
 | Add / remove a timeline entry           | `src/content/journey.js`          |
-| Change my name, role, tagline, About    | `src/content/profile.js`          |
-| Change the "Hours" counter              | `src/content/profile.js` → `stats`|
+| Change my name, banner text, About    | `src/content/profile.js`          |
+| Change the banner numbers                | `src/content/profile.js` → `banner.stats` |
 | Change email / GitHub / LinkedIn        | `src/content/links.js`            |
 | Change the "Open to" cards              | `src/content/openTo.js`           |
 | Change the flip cards                   | `src/content/facts.js`            |
@@ -75,7 +75,7 @@ Every file starts with a comment block that explains it and has a **copy-paste T
      file: "10-aws-cloud.jpg",
    },
    ```
-3. Save. Done — the card appears, it's numbered **10** automatically, and the **Certificates counter** in the hero goes from 9 to 10 by itself.
+3. Save. Done — the card appears, it's numbered **10** automatically, and the count under the strip updates by itself. (The banner numbers are typed in `profile.js`.)
 
 **Remove one:** delete its whole `{ … },` block.
 **Reorder:** cut and paste blocks.
@@ -105,6 +105,9 @@ If the page turns blank after an edit, look at the terminal where `npm run dev` 
 ## 🔤 Section headings (the one thing that lives in `index.html`)
 
 Big headings like *"Proof of progress."* or *"The story so far"* have a scramble animation and are written in `index.html`. Search for ✏️ to find them. Only change the words between the tags.
+
+## 🔒 Security
+The built site has a Content Security Policy (see `vite.config.js`). Never put passwords or API keys in this project: everything in it is public.
 
 ## 🌍 Deploy
 Run `npm run build` and upload the **contents of `dist/`** to GitHub Pages, Netlify or Vercel

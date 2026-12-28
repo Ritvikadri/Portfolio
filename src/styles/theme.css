@@ -4,18 +4,9 @@ html.light-theme :is(.ab-title,.ab-text,.sec-title,#skills h2,#certificates h2,#
 html.light-theme :is(.looking-intro,.tl p){color:#344b69}
 html.light-theme .ab-w{opacity:calc(.2 + .8*var(--k,1));text-shadow:0 0 calc(var(--g,0)*22px) rgba(36,104,223,calc(var(--g,0)*.45))}
 html.light-theme .ab-hl{color:#1b5fd0}
-html.light-theme :is(header,.rail){text-shadow:none}
+html.light-theme :is(.rail){text-shadow:none}
 html.light-theme .sh-status{color:#0b1a33;background:rgba(255,255,255,.8)}
 /* hero */
-html.light-theme .hx-welcome span{background-image:linear-gradient(90deg,#465d8c 25%,#2468df 50%,#465d8c 75%)}
-html.light-theme :is(.hx-handle span,.hx-role){color:var(--ink)}
-html.light-theme .hx-tag{color:#3d5273}
-html.light-theme .hx-tag .c1{color:#1d62d6}
-html.light-theme .hx-tag .c2{color:#0b7490}
-html.light-theme .hx-tag .c3{background-image:linear-gradient(90deg,#5b3fd0,#9333c9)}
-html.light-theme .hx-name{filter:drop-shadow(0 6px 18px rgba(36,104,223,.18))}
-html.light-theme .hx-stat b{background-image:linear-gradient(180deg,#2468df,#123f9a);filter:none}
-html.light-theme .hx-stat span{color:var(--ink)}
 html.light-theme .gb-static{color:#0b1a33;background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1px rgba(36,104,223,.35),0 10px 24px -14px rgba(20,50,100,.35)}
 html.light-theme .gb-primary .gb-static{color:#fff;background:#1f5fe0}
 /* ribbon */
@@ -43,7 +34,6 @@ html.light-theme .bd{background:rgba(214,227,248,.82)}
 html.light-theme .bd-card{background:#fff;border-color:rgba(24,74,145,.16)}
 html.light-theme .bd-x{background:#fff;color:#1b5fd0}
 /* "there's more": title sits on both the picture and the page */
-html.light-theme .more-wrap .scroll-expand__title{color:#2468df;text-shadow:0 0 18px #fff,0 0 4px #fff}
 html.light-theme :is(.more-ov,.more-h){color:var(--ink);text-shadow:0 0 30px #fff}
 html.light-theme .more-sub{color:#1b5fd0}
 html.light-theme .more-desc{color:#2c4163}
@@ -83,14 +73,6 @@ html.light-theme .more-wrap .scroll-expand__hint{color:#4c6187}
   .fc-title{font-size:clamp(36px,11vw,48px)}
   .fc-body{padding:24px 22px}
   .theme-rope-wrap{right:-66px;transform:scale(.75);transform-origin:top right}
-  .hx{padding:96px 16px 48px}
-  .hx-welcome{gap:8px;letter-spacing:.2em;font-size:10px;white-space:nowrap}
-  .hx-kick,.hx-handle{gap:10px;width:100%}
-  .hx-kick span{font-size:clamp(11px,3.6vw,18px);letter-spacing:.2em;padding-left:.2em}
-  .hx-handle span{font-size:17px}
-  .hx-name{font-size:clamp(58px,19vw,130px)}
-  .hx-cta{flex-direction:column;align-items:center}
-  .hx-stat-row{padding:18px 4px}
   .marquee{padding:24px 0}
   #about .about-grid{padding:92px 20px 2vh}
   #about .lan3d-wrap{height:520px}
@@ -116,8 +98,8 @@ html.light-theme .more-wrap .scroll-expand__hint{color:#4c6187}
   .chip{--e:1}
 }
 
-/* phones: trim sideways overflow on <main> only. Never set overflow on <html>: it breaks the pinned (sticky) scroll sections */
-@media(max-width:700px){main{overflow-x:clip}}
+/* trim sideways overflow on <main> only. Never set overflow on <html>: it breaks the pinned (sticky) scroll sections */
+main{overflow-x:clip}
 
 /* ===== dot background on THE STACK / OBSESSIONS / RIGHT NOW ===== */
 .fc{background:#131017}
@@ -173,3 +155,15 @@ html.light-theme .nav-arrows button:hover{background:#2468df;color:#fff}
 #certificates .cert-heading{margin-bottom:3vh}
 #certificates .cert-pin{padding-bottom:28px}
 #certificates .cert-progress{margin-top:10px}
+
+/* ===== reduced motion: show everything that normally animates in ===== */
+@media(prefers-reduced-motion:reduce){
+  .chip{--e:1}
+  .skills .pin{position:static;height:auto}
+  .ot-item{opacity:1;transform:none}
+  [data-scramble]{visibility:visible}
+}
+
+/* ===== light theme: readability ===== */
+html.light-theme .cert-card img{background:rgba(24,74,145,.05)}
+html.light-theme .more-wrap .scroll-expand__title{color:#fff;text-shadow:0 2px 18px rgba(4,16,48,.9),0 0 3px rgba(4,16,48,.9)}

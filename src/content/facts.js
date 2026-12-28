@@ -26,9 +26,9 @@ export const FACT_CARDS = [
     glow: "#62c9ff",
     shadow: "rgba(40,160,255,.6)",
     // front: your headline tools (pick any you like)
-    front: ["Python", "React", "Streamlit", "FastAPI", "Flask", "JavaScript", "Git", "AI APIs"],
+    front: ["Python", "C++/C", "HTML5", "CSS3", "JavaScript", "React", "Pandas, NumPy, Seaborn", "TensorFlow, PyTorch", "Flask, FastAPI"],
     // back: automatic from skills.js  (edit your skills THERE)
-    back: SKILL_GROUPS.map(g => [g.title, g.items]),
+    back: [["Powered by Code", ["I work with Python and C/C++ for programming and problem-solving, alongside HTML5, CSS3, JavaScript, and React for building interactive web applications. My toolkit includes Flask and FastAPI for backend development, Pandas, NumPy, and Seaborn for data analysis, and TensorFlow and PyTorch for AI/ML development. I'm constantly expanding my technical expertise to build intelligent, scalable, and innovative solutions that address real-world challenges."]]],
   },
   {
     key: "obsessions",
@@ -36,8 +36,8 @@ export const FACT_CARDS = [
     kicker: "Where my curiosity goes",
     glow: "#8f9bff",
     shadow: "rgba(110,110,255,.6)",
-    front: ["Web dev", "AI / ML", "Systems & OS", "Networking", "Security", "Games & graphics", "Developer tools"],
-    back: [["Always exploring", ["Web dev", "AI / ML", "Systems & OS", "Networking", "Security", "Games & graphics", "Developer tools"]]],
+    front: ["Full-Stack Development", "AI / ML", "Cybersecurity", "Open-Source Development", "Systems & OS", "Emerging Technologies", "Startups & Entrepreneurship"],
+    back: [["Always exploring", ["I'm driven by curiosity and a passion for technology, constantly exploring full-stack development, AI/ML, cybersecurity, and the systems that power the digital world. I enjoy diving into open-source development, discovering emerging technologies, and turning ideas into meaningful solutions. Beyond coding, I'm fascinated by startups and entrepreneurship, with the ambition to build innovative products that solve real-world problems and create lasting impact."]]],
   },
   {
     key: "now",
@@ -45,10 +45,9 @@ export const FACT_CARDS = [
     kicker: "In progress",
     glow: "#3de0d0",
     shadow: "rgba(40,200,190,.5)",
-    front: ["Building TextTone", "Learning C", "First open-source contributions"],
+    front: ["AI/ML Internship at Labmentix", "Building CodeXpert", "Learning JAVA", "Making open-source contributions", "Exploring Startup Opportunities"],
     back: [
-      ["Building", ["TextTone", "Text-to-speech studio with AI"]],
-      ["Now learning", NOW_LEARNING], // automatic from skills.js
+      ["Building the core", ["I'm currently gaining hands-on experience through my AI/ML internship at Labmentix while building CodeXpert, an AI-powered developer platform. Alongside this, I'm expanding my programming skills by learning Java, contributing to open-source projects, and exploring startup opportunities. My focus is on continuous learning, building impactful products, and turning innovative ideas into reality."]],
     ],
   },
 ];

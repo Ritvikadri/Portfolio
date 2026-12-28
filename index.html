@@ -10,11 +10,10 @@
 <title>{{SITE_TITLE}}</title>
 <meta name="description" content="{{SITE_DESCRIPTION}}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
-<noscript><style>.loader{display:none}body.loading{overflow:auto}.word,.hero>*{opacity:1!important;transform:none!important}.w{opacity:1!important}[data-reveal],[data-scramble]{opacity:1!important;visibility:visible!important;transform:none!important}</style></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Kaushan+Script&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body class="loading">
+<noscript><p style="padding:24px;color:#fff;background:#03040c">Please turn on JavaScript to view this portfolio.</p></noscript>
 <!--
   ╔══════════════════════════════════════════════════════════════════════╗
   ║  index.html = the SKELETON of the page.                              ║
@@ -27,7 +26,7 @@
   ║      link, your name…?  →  open  src/content/  instead.              ║
   ║                                                                      ║
   ║  The only text you edit HERE are the SECTION TITLES (the big         ║
-  ║  headings such as "Proof of progress."). They are marked ✏️ below.   ║
+  ║  headings such as "Proof of progress"). They are marked ✏️ below.   ║
   ╚══════════════════════════════════════════════════════════════════════╝
 -->
 
@@ -38,11 +37,9 @@
 <div class="gridfx" aria-hidden="true"></div>
 <canvas class="embers" aria-hidden="true"></canvas>
 <div class="vig" aria-hidden="true"></div>
-<div class="scan" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 <canvas class="trail" aria-hidden="true"></canvas>
 
-<div class="rage-flash" aria-hidden="true"></div>
 <div class="progress"></div>
 <aside class="rail" aria-hidden="true"><span class="rail-sec">HERO</span><div class="rail-line"><i></i></div><span class="rail-pct">00</span></aside>
 
@@ -92,7 +89,7 @@
     <div class="cert-pin">
       <div class="cert-heading">
         <!-- ✏️ section title + hint text -->
-        <div><p class="tag">CERTIFICATES</p><h2>Proof of progress<span>.</span></h2><p class="cert-hint">Plays on its own. Drag or swipe to browse.</p></div>
+        <div><p class="tag">CERTIFICATES</p><h2>Proof of progress<span>.</span></h2><p class="cert-hint">Learning, building, and growing with every step.</p></div>
       </div>
       <div class="cert-window"><!-- the cards are inserted into the empty track below by React -->
       <div class="cert-track" id="certificate-track" aria-live="polite"></div></div>
@@ -114,11 +111,11 @@
     <div class="looking-head">
       <!-- ✏️ section title + intro sentence -->
       <p class="tag" data-scramble>OPEN TO</p>
-      <h2 data-scramble>Good work starts<br>with a team.</h2>
-      <p class="looking-intro">I’m looking for chances to learn, contribute, and build useful things with people who enjoy solving real problems.</p>
+      <h2 data-scramble>Great work starts<br> with a team.</h2>
+      <p class="looking-intro">Eager to learn, contribute, and build meaningful solutions together.</p>
     </div>
     <div id="looking-root"></div>
-    <div class="looking-cta" data-glass='[{"label":"Let’s talk ↘","href":"#contact","variant":"primary","size":"lg"}]'></div>
+    <div class="looking-cta" data-glass='[{"label":"Let’s talk ↘","href":"#contact","size":"lg"}]'></div>
   </section>
   <!-- CONTACT. Buttons: src/content/links.js -> CONTACT_BUTTONS -->
   <section class="contact" id="contact" data-sec="CONTACT">
@@ -134,7 +131,6 @@
   <p class="mono" id="footer-root"></p>
 </footer>
 
-<script src="/script.js"></script>
 <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

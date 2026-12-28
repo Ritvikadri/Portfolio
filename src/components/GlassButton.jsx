@@ -23,7 +23,8 @@ export default function GlassButton({ children, onClick, href, variant = "ghost"
   useEffect(() => {
     const el = ref.current;
     if (!el) return undefined;
-    const io = new IntersectionObserver(([e]) => setLive(e.isIntersecting), { rootMargin: "120px" });
+    // never swap a button that has keyboard focus: replacing the element would drop the focus
+    const io = new IntersectionObserver(([e]) => { if (!el.contains(document.activeElement)) setLive(e.isIntersecting); }, { rootMargin: "120px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);
@@ -35,7 +36,7 @@ export default function GlassButton({ children, onClick, href, variant = "ghost"
     if (!href) return;
     if (href.startsWith("#")) { const t = document.querySelector(href); if (t) t.scrollIntoView({ behavior: "smooth" }); }
     else if (/^(mailto|tel):/.test(href)) window.location.href = href;
-    else window.open(href, "_blank", "noopener");
+    else window.open(href, "_blank", "noopener,noreferrer");
   };
   const st = mono
     ? { padding: pad, fontSize: fs, fontFamily: "'JetBrains Mono',monospace", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", ...style }

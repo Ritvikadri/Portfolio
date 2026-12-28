@@ -26,7 +26,7 @@ export function CertificateCards() {
                 />}
             <h3>{c.title}</h3>
             <p>{c.description}</p>
-            <a className="cert-open" href={url} target="_blank" rel="noopener">{isPdf ? "Open certificate ↗" : "View certificate ↗"}</a>
+            <a className="cert-open" href={url} target="_blank" rel="noopener noreferrer">{isPdf ? "Open certificate ↗" : "View certificate ↗"}</a>
           </article>
         );
       })}

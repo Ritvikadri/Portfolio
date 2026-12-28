@@ -25,7 +25,7 @@ export default function MoreExpand() {
   return (
     <div ref={root} className="more-wrap">
       <ScrollExpand
-        src={base + "more-bg.jpg"} alt="" title={MORE.heading} scrollHint="SCROLL"
+        src={base + "more-bg.webp"} alt="" title={MORE.heading} scrollHint="SCROLL"
         useWindowScroll startWidth={42} startHeight={58} startRadius={28} mediaZoom={1.25}
         scrollDistance={SCROLL_DISTANCE} holdDistance={0.45} smoothing={0.1} overlayScrim={0}
       >
