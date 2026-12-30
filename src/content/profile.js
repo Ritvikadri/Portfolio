@@ -38,7 +38,7 @@ export const PROFILE = {
   // ---- ABOUT paragraph (words light up as you scroll) ----
   // **double stars** = the words that glow brighter.
   about:
-    "I'm a CSE student at Dayananda Sagar University passionate about **software development**, **AI**, and **cybersecurity**, " +
+    "I'm a CSE student at Dayananda Sagar University, passionate about **software development**, **AI**, and **cybersecurity**, " +
     "building practical projects and learning through hands-on experience. My goal is to become a skilled software engineer and " +
     "**entrepreneur**, and to build a startup that uses innovation to solve real-world problems.",
 
