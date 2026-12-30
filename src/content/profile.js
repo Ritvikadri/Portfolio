@@ -45,8 +45,8 @@ export const PROFILE = {
   // ---- Scrolling outline-text ribbon between HERO and ABOUT ----
   // Two rows of words. A ✦ is added between them automatically.
   marquee: {
-    topRow: ["AI", "ML", "WEB DEVELOPMENT", "PYTHON", "OPEN SOURCE"],
-    bottomRow: ["STREAMLIT", "REACT", "FASTAPI", "FLASK", "PYTHON", "C++", "GIT"],
+    topRow: ["ML", "AI", "WEB DEVELOPMENT", "PYTHON", "OPEN SOURCE"],
+    bottomRow: ["HTML", "REACT", "FASTAPI", "FLASK", "JAVA", "C++", "GIT"],
   },
 
   // ---- "THERE'S MORE." full-screen section after the projects ----
